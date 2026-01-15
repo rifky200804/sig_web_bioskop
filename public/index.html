@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinema Finder - Jawa Barat</title>
+    
+    <!-- Tailwind Output -->
+    <link href="/css/style.css" rel="stylesheet">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Outfit', sans-serif; }
+        #map { height: 100%; width: 100%; border-radius: 0.5rem; }
+    </style>
+</head>
+<body class="h-screen flex flex-col overflow-hidden">
+
+    <!-- Header -->
+    <!-- Header -->
+    <header class="border-b shadow-md z-20 transition-colors duration-300 bg-white border-gray-200 dark:bg-tix-navy dark:border-gray-700">
+        <div class="container mx-auto px-4 py-4 flex flex-row items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-tix-red rounded-lg flex items-center justify-center text-white font-bold text-xl">
+                    C
+                </div>
+                <h1 class="text-2xl font-bold tracking-tight text-tix-navy dark:text-white">Cinema<span class="text-tix-red">Finder</span> <span class="text-sm font-normal text-gray-500 dark:text-gray-400 ml-2 hidden sm:inline">Jawa Barat</span></h1>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <!-- Theme Toggle Split Switch -->
+                <div class="flex items-center bg-gray-200 dark:bg-gray-800 rounded-full p-1 cursor-pointer w-[7rem] h-[3rem] relative" id="themeToggle">
+                    <!-- Slider Background -->
+                    <div class="absolute left-1 w-[3.2rem] h-[2.5rem] bg-white dark:bg-tix-blue rounded-full shadow-md transition-transform duration-300 transform dark:translate-x-full"></div>
+                    
+                    <!-- Sun (Light) -->
+                    <div class="flex-1 flex justify-center items-center z-10 text-yellow-500 dark:text-gray-500 transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                        </svg>
+                    </div>
+                    
+                    <!-- Moon (Dark) -->
+                    <div class="flex-1 flex justify-center items-center z-10 text-gray-400 dark:text-tix-red transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col md:flex-row overflow-hidden relative">
+        
+        <!-- Sidebar -->
+        <aside class="w-full md:w-1/3 lg:w-1/4 flex flex-col z-10 transition-all duration-300 bg-white border-r border-gray-200 dark:bg-tix-dark dark:border-gray-700">
+            <!-- Movie Selection View -->
+            <div id="movieView" class="flex flex-col h-full">
+                <div class="p-4 border-b shadow-sm bg-white border-gray-200 dark:bg-tix-navy dark:border-gray-800">
+                    <h2 class="font-semibold text-lg flex items-center mb-3 text-gray-900 dark:text-white">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-tix-red" viewBox="0 0 20 20" fill="currentColor">
+                            <path d="M4 3a2 2 0 100 4h12a2 2 0 100-4H4z" />
+                            <path fill-rule="evenodd" d="M3 8h14v7a2 2 0 01-2 2H5a2 2 0 01-2-2V8zm5 3a1 1 0 011-1h2a1 1 0 110 2H9a1 1 0 01-1-1z" clip-rule="evenodd" />
+                        </svg>
+                        Sedang Tayang
+                    </h2>
+                    <div class="relative">
+                        <input type="text" id="movieSearch" placeholder="Cari film..." class="w-full pl-9 pr-3 py-2 rounded-lg text-sm border focus:border-tix-red focus:ring-1 focus:ring-tix-red transition outline-none bg-gray-100 border-gray-300 text-gray-900 placeholder-gray-500 dark:bg-gray-900 dark:border-tix-blue dark:text-white dark:placeholder-gray-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 absolute left-3 top-2.5 text-gray-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </div>
+                </div>
+                <div id="movieList" class="flex-1 overflow-y-auto p-4 space-y-4 custom-scrollbar">
+                    <!-- Movies injected here -->
+                    <div class="animate-pulse space-y-4">
+                       <div class="h-32 bg-gray-200 dark:bg-gray-800 rounded-lg"></div>
+                       <div class="h-32 bg-gray-200 dark:bg-gray-800 rounded-lg"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cinema Selection View (Initially Hidden) -->
+            <div id="cinemaView" class="hidden flex-col h-full bg-white dark:bg-tix-dark">
+                <div class="p-4 border-b border-gray-200 dark:border-gray-800 bg-white dark:bg-tix-navy">
+                    <button id="backToMovies" class="text-sm text-tix-red hover:text-red-400 flex items-center mb-3 font-medium transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                        </svg>
+                        Kembali ke Daftar Film
+                    </button>
+                    <div id="selectedMovieInfo" class="flex items-start space-x-3 animate-fade-in">
+                        <!-- Selected Movie Info -->
+                    </div>
+                </div>
+                <div class="px-4 py-2 text-xs flex justify-between items-center border-b bg-gray-100 border-gray-200 text-gray-600 dark:bg-gray-900 dark:text-gray-400 dark:border-gray-800">
+                    <span id="cinemaCount">Memuat lokasi...</span>
+                </div>
+                <div id="cinemaList" class="flex-1 overflow-y-auto p-4 space-y-3 custom-scrollbar">
+                    <!-- Cinemas list -->
+                </div>
+            </div>
+        </aside>
+
+        <!-- Map Container -->
+        <div class="flex-1 p-4 bg-gray-900 relative">
+            <div id="map" class="shadow-2xl border-2 border-gray-700"></div>
+            
+            <!-- Loading Overlay -->
+            <div id="loadingMap" class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+                <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-tix-red"></div>
+            </div>
+        </div>
+        
+    </main>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    
+    <!-- Main JS -->
+    <script src="/js/main.js"></script>
+</body>
+</html>

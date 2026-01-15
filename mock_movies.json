@@ -1,0 +1,37 @@
+[
+  {
+    "id": "m1",
+    "title": "Spider-Man: No Way Home",
+    "poster": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4GY0d.jpg",
+    "genre": "Action, Adventure",
+    "description": "Identity revealed, Peter asks Doctor Strange for help. When a spell goes wrong, dangerous foes from other worlds start to appear."
+  },
+  {
+    "id": "m2",
+    "title": "Avatar: The Way of Water",
+    "poster": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmPA.jpg",
+    "genre": "Science Fiction, Action",
+    "description": "Jake Sully lives with his newfound family formed on the extrasolar moon Pandora. Once a familiar threat returns to finish what was previously started."
+  },
+  {
+    "id": "m3",
+    "title": "Pengabdi Setan 2: Communion",
+    "poster": "https://image.tmdb.org/t/p/w500/5be606H75Xz1P90F3u3x0sTzVz.jpg",
+    "genre": "Horror",
+    "description": "Several years after managing to save themselves from a terrible incident that made them lose their mother and the youngest Ian, Rini and her younger siblings."
+  },
+  {
+    "id": "m4",
+    "title": "The Batman",
+    "poster": "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+    "genre": "Crime, Mystery, Thriller",
+    "description": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler."
+  },
+  {
+    "id": "m5",
+    "title": "KKN di Desa Penari",
+    "poster": "https://image.tmdb.org/t/p/w500/h7dZpJBXlF0d80c3eC3cT0.jpg",
+    "genre": "Horror",
+    "description": "Six students who have to carry out KKN in a remote village, are warned not to cross the forbidden gate limit."
+  }
+]

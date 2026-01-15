@@ -1,0 +1,137 @@
+[
+  {
+    "id": "1",
+    "name": "XXI CSB Mall",
+    "city": "Cirebon",
+    "address": "CSB Mall Lt. 2, Jl. Dr. Cipto Mangunkusumo No. 26",
+    "lat": -6.7202,
+    "lon": 108.5528,
+    "movies": ["m1", "m3", "m4"]
+  },
+  {
+    "id": "2",
+    "name": "XXI Ciwalk",
+    "city": "Bandung",
+    "address": "Cihampelas Walk, Jl. Cihampelas No. 160",
+    "lat": -6.8936,
+    "lon": 107.6053,
+    "movies": ["m1", "m2", "m3", "m4", "m5"]
+  },
+  {
+    "id": "3",
+    "name": "CGV Paris Van Java",
+    "city": "Bandung",
+    "address": "Paris Van Java Mall, Jl. Sukajadi No. 131-139",
+    "lat": -6.8893,
+    "lon": 107.5962,
+    "movies": ["m2", "m5"]
+  },
+  {
+    "id": "4",
+    "name": "XXI Trans Studio Mall",
+    "city": "Bandung",
+    "address": "Trans Studio Mall Lt. 3, Jl. Gatot Subroto No. 289",
+    "lat": -6.9261,
+    "lon": 107.6365,
+    "movies": ["m1", "m2", "m4"]
+  },
+  {
+    "id": "5",
+    "name": "XXI Botani Square",
+    "city": "Bogor",
+    "address": "Botani Square Lt. 2, Jl. Raya Pajajaran",
+    "lat": -6.6025,
+    "lon": 106.8055,
+    "movies": ["m1", "m3"]
+  },
+  {
+    "id": "6",
+    "name": "CGV Vivo Sentul",
+    "city": "Bogor",
+    "address": "Vivo Mall Sentul, Jl. Raya Bogor KM 50",
+    "lat": -6.5369,
+    "lon": 106.8406,
+    "movies": ["m2", "m4", "m5"]
+  },
+  {
+    "id": "7",
+    "name": "XXI Mega Bekasi",
+    "city": "Bekasi",
+    "address": "Mega Bekasi Hypermall Lt. 3, Jl. Jend. Ahmad Yani No. 1",
+    "lat": -6.2486,
+    "lon": 106.9926,
+    "movies": ["m1", "m2", "m3", "m4", "m5"]
+  },
+  {
+    "id": "8",
+    "name": "CGV Bekasi Cyber Park",
+    "city": "Bekasi",
+    "address": "Bekasi Cyber Park Lt. 2, Jl. KH. Noer Ali No. 177",
+    "lat": -6.2464,
+    "lon": 106.9912,
+    "movies": ["m3", "m5"]
+  },
+  {
+    "id": "9",
+    "name": "XXI Depok Town Square",
+    "city": "Depok",
+    "address": "Depok Town Square Lt. 2, Jl. Margonda Raya No. 1",
+    "lat": -6.3725,
+    "lon": 106.8339,
+    "movies": ["m1", "m4"]
+  },
+  {
+    "id": "10",
+    "name": "CGV Margo City",
+    "city": "Depok",
+    "address": "Margo City Lt. 2, Jl. Margonda Raya No. 358",
+    "lat": -6.3729,
+    "lon": 106.8351,
+    "movies": ["m2", "m3", "m5"]
+  },
+  {
+    "id": "11",
+    "name": "XXI Resinda Park Mall",
+    "city": "Karawang",
+    "address": "Resinda Park Mall Lt. 2, Jl. Resinda Raya No. 1",
+    "lat": -6.3155,
+    "lon": 107.2797,
+    "movies": ["m1", "m2"]
+  },
+  {
+    "id": "12",
+    "name": "CGV Festive Walk",
+    "city": "Karawang",
+    "address": "Festive Walk Mall Lt. 5, Jl. Galuh Mas Raya",
+    "lat": -6.3218,
+    "lon": 107.2941,
+    "movies": ["m3", "m4", "m5"]
+  },
+  {
+    "id": "13",
+    "name": "XXI Plaza Asia",
+    "city": "Tasikmalaya",
+    "address": "Plaza Asia Lt. GF, Jl. HZ. Mustofa No. 326",
+    "lat": -7.3486,
+    "lon": 108.2173,
+    "movies": ["m1", "m5"]
+  },
+  {
+    "id": "14",
+    "name": "CGV Transmart Tasikmalaya",
+    "city": "Tasikmalaya",
+    "address": "Transmart Tasikmalaya Lt. 1, Jl. Ir. H. Djuanda",
+    "lat": -7.3114,
+    "lon": 108.2045,
+    "movies": ["m2", "m3", "m4"]
+  },
+  {
+    "id": "15",
+    "name": "XXI Mayasari Plaza",
+    "city": "Tasikmalaya",
+    "address": "Mayasari Plaza Lt. 3, Jl. Pasar Wetan",
+    "lat": -7.3276,
+    "lon": 108.2238,
+    "movies": ["m1", "m2"]
+  }
+]

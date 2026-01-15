@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .btn-primary {
+        @apply bg-tix-red hover:bg-red-600 text-white font-bold py-2 px-4 rounded transition duration-300;
+    }
+    .input-field {
+        @apply w-full px-4 py-2 rounded-lg border focus:outline-none focus:border-tix-red
+               bg-white border-gray-300 text-gray-900
+               dark:bg-tix-navy dark:border-gray-600 dark:text-white;
+    }
+    .card-cinema {
+        @apply p-4 rounded-lg shadow-lg border hover:border-tix-red transition duration-300
+               bg-white border-gray-200
+               dark:bg-tix-navy dark:border-gray-700;
+    }
+}
+
+body {
+    @apply font-sans transition-colors duration-300
+           bg-gray-50 text-gray-900
+           dark:bg-tix-dark dark:text-white;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #1a1a2e;
+}
+::-webkit-scrollbar-thumb {
+    background: #0f3460;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #e94560;
+}
